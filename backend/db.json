@@ -1,0 +1,419 @@
+
+{
+  "cuerpos_celestes": [
+    {
+      "id": 1,
+      "nombre": "Sol",
+      "tipo": "estrella",
+      "clasificacion": "Enana amarilla (tipo G)",
+      "posicion_en_sistema": 0,
+      "diametro_km": 1392700,
+      "masa_kg": 1.989e+30,
+      "temperatura_superficie_K": 5778,
+      "temperatura_nucleo_K": 15000000,
+      "edad_anos": 4600000000,
+      "composicion": {
+        "hidrogeno_porcentaje": 73.46,
+        "helio_porcentaje": 24.85,
+        "otros_porcentaje": 1.69
+      },
+      "luminosidad_W": 3.828e+26,
+      "rotacion_dias": 25.38,
+      "gravedad_m_s2": 274,
+      "color": "blanco-amarillento",
+      "distancia_centro_galaxia_años_luz": 26000,
+      "planetas_orbitando": 8,
+      "curiosidades": [
+        "Contiene el 99.86% de la masa total del sistema solar",
+        "Su energía proviene de la fusión nuclear de hidrógeno en helio",
+        "La luz solar tarda 8 minutos y 20 segundos en llegar a la Tierra"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 2,
+      "nombre": "Mercurio",
+      "tipo": "planeta",
+      "clasificacion": "planeta terrestre",
+      "posicion_en_sistema": 1,
+      "diametro_km": 4879,
+      "masa_kg": 3.301e+23,
+      "distancia_sol_km": 57909227,
+      "distancia_sol_ua": 0.387,
+      "periodo_orbital_dias": 88,
+      "periodo_rotacion_dias": 58.6,
+      "temperatura_max_C": 430,
+      "temperatura_min_C": -180,
+      "gravedad_m_s2": 3.7,
+      "tiene_atmosfera": false,
+      "tiene_anillos": false,
+      "numero_lunas": 0,
+      "composicion_superficie": "roca y metales",
+      "color_predominante": "gris",
+      "velocidad_orbital_km_s": 47.87,
+      "excentricidad_orbital": 0.206,
+      "curiosidades": [
+        "Es el planeta más pequeño del sistema solar",
+        "A pesar de ser el más cercano al Sol, no es el más caliente",
+        "Un día en Mercurio dura más que un año mercuriano"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 3,
+      "nombre": "Venus",
+      "tipo": "planeta",
+      "clasificacion": "planeta terrestre",
+      "posicion_en_sistema": 2,
+      "diametro_km": 12104,
+      "masa_kg": 4.867e+24,
+      "distancia_sol_km": 108208930,
+      "distancia_sol_ua": 0.723,
+      "periodo_orbital_dias": 224.7,
+      "periodo_rotacion_dias": 243,
+      "temperatura_superficie_C": 465,
+      "gravedad_m_s2": 8.87,
+      "tiene_atmosfera": true,
+      "composicion_atmosfera": {
+        "CO2_porcentaje": 96.5,
+        "N2_porcentaje": 3.5
+      },
+      "presion_atmosferica_atm": 92,
+      "tiene_anillos": false,
+      "numero_lunas": 0,
+      "color_predominante": "amarillo-naranja",
+      "velocidad_orbital_km_s": 35.02,
+      "excentricidad_orbital": 0.007,
+      "rotacion_retrograda": true,
+      "curiosidades": [
+        "Es el planeta más caliente del sistema solar",
+        "Rota en dirección opuesta a la mayoría de los planetas",
+        "Su presión atmosférica es 92 veces mayor que la de la Tierra"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 4,
+      "nombre": "Tierra",
+      "tipo": "planeta",
+      "clasificacion": "planeta terrestre",
+      "posicion_en_sistema": 3,
+      "diametro_km": 12742,
+      "masa_kg": 5.972e+24,
+      "distancia_sol_km": 149598262,
+      "distancia_sol_ua": 1,
+      "periodo_orbital_dias": 365.25,
+      "periodo_rotacion_horas": 23.93,
+      "temperatura_media_C": 15,
+      "temperatura_max_C": 56.7,
+      "temperatura_min_C": -89.2,
+      "gravedad_m_s2": 9.81,
+      "tiene_atmosfera": true,
+      "composicion_atmosfera": {
+        "N2_porcentaje": 78.09,
+        "O2_porcentaje": 20.95,
+        "Ar_porcentaje": 0.93,
+        "CO2_porcentaje": 0.04
+      },
+      "presion_atmosferica_atm": 1,
+      "tiene_anillos": false,
+      "numero_lunas": 1,
+      "lunas": [
+        {
+          "nombre": "Luna",
+          "diametro_km": 3474,
+          "distancia_planeta_km": 384400,
+          "periodo_orbital_dias": 27.3
+        }
+      ],
+      "porcentaje_agua_superficie": 71,
+      "color_predominante": "azul",
+      "velocidad_orbital_km_s": 29.78,
+      "excentricidad_orbital": 0.017,
+      "tiene_vida_conocida": true,
+      "curiosidades": [
+        "Único planeta conocido con vida",
+        "El 71% de su superficie está cubierta de agua",
+        "Tiene el mayor satélite natural en proporción a su tamaño del sistema solar"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 5,
+      "nombre": "Marte",
+      "tipo": "planeta",
+      "clasificacion": "planeta terrestre",
+      "posicion_en_sistema": 4,
+      "diametro_km": 6779,
+      "masa_kg": 6.39e+23,
+      "distancia_sol_km": 227936637,
+      "distancia_sol_ua": 1.524,
+      "periodo_orbital_dias": 687,
+      "periodo_rotacion_horas": 24.62,
+      "temperatura_media_C": -60,
+      "temperatura_max_C": 20,
+      "temperatura_min_C": -125,
+      "gravedad_m_s2": 3.71,
+      "tiene_atmosfera": true,
+      "composicion_atmosfera": {
+        "CO2_porcentaje": 95.32,
+        "N2_porcentaje": 2.6,
+        "Ar_porcentaje": 1.9
+      },
+      "presion_atmosferica_atm": 0.006,
+      "tiene_anillos": false,
+      "numero_lunas": 2,
+      "lunas": [
+        {
+          "nombre": "Fobos",
+          "diametro_km": 22.2,
+          "distancia_planeta_km": 9376,
+          "periodo_orbital_horas": 7.66
+        },
+        {
+          "nombre": "Deimos",
+          "diametro_km": 12.6,
+          "distancia_planeta_km": 23463,
+          "periodo_orbital_dias": 1.26
+        }
+      ],
+      "color_predominante": "rojo",
+      "velocidad_orbital_km_s": 24.08,
+      "excentricidad_orbital": 0.093,
+      "volcan_mas_alto": "Olympus Mons (21.9 km)",
+      "canon_mas_largo": "Valles Marineris (4000 km)",
+      "curiosidades": [
+        "Tiene el volcán más grande del sistema solar: Olympus Mons",
+        "Su color rojizo se debe al óxido de hierro en su superficie",
+        "Tiene las dos lunas más pequeñas conocidas del sistema solar"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 6,
+      "nombre": "Júpiter",
+      "tipo": "planeta",
+      "clasificacion": "gigante gaseoso",
+      "posicion_en_sistema": 5,
+      "diametro_km": 139820,
+      "masa_kg": 1.898e+27,
+      "distancia_sol_km": 778547200,
+      "distancia_sol_ua": 5.203,
+      "periodo_orbital_anos": 11.86,
+      "periodo_rotacion_horas": 9.93,
+      "temperatura_media_C": -110,
+      "temperatura_nucleo_C": 24000,
+      "gravedad_m_s2": 24.79,
+      "tiene_atmosfera": true,
+      "composicion_atmosfera": {
+        "hidrogeno_porcentaje": 89.8,
+        "helio_porcentaje": 10.2
+      },
+      "tiene_anillos": true,
+      "numero_lunas": 95,
+      "lunas_principales": [
+        {
+          "nombre": "Io",
+          "diametro_km": 3642
+        },
+        {
+          "nombre": "Europa",
+          "diametro_km": 3122
+        },
+        {
+          "nombre": "Ganimedes",
+          "diametro_km": 5268
+        },
+        {
+          "nombre": "Calisto",
+          "diametro_km": 4821
+        }
+      ],
+      "color_predominante": "naranja y beige",
+      "velocidad_orbital_km_s": 13.07,
+      "excentricidad_orbital": 0.049,
+      "gran_mancha_roja": true,
+      "curiosidades": [
+        "Es el planeta más grande del sistema solar",
+        "La Gran Mancha Roja es una tormenta que lleva más de 350 años activa",
+        "Tiene más lunas que cualquier otro planeta del sistema solar"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 7,
+      "nombre": "Saturno",
+      "tipo": "planeta",
+      "clasificacion": "gigante gaseoso",
+      "posicion_en_sistema": 6,
+      "diametro_km": 116460,
+      "masa_kg": 5.683e+26,
+      "distancia_sol_km": 1426666422,
+      "distancia_sol_ua": 9.537,
+      "periodo_orbital_anos": 29.46,
+      "periodo_rotacion_horas": 10.66,
+      "temperatura_media_C": -140,
+      "gravedad_m_s2": 10.44,
+      "tiene_atmosfera": true,
+      "composicion_atmosfera": {
+        "hidrogeno_porcentaje": 96.3,
+        "helio_porcentaje": 3.25
+      },
+      "tiene_anillos": true,
+      "anillos": {
+        "numero_anillos_principales": 7,
+        "diametro_anillos_km": 282000,
+        "grosor_anillos_km": 1,
+        "composicion": "hielo y roca"
+      },
+      "numero_lunas": 146,
+      "lunas_principales": [
+        {
+          "nombre": "Titán",
+          "diametro_km": 5150,
+          "tiene_atmosfera": true
+        },
+        {
+          "nombre": "Encelado",
+          "diametro_km": 504,
+          "tiene_oceano_subsuperficial": true
+        },
+        {
+          "nombre": "Mimas",
+          "diametro_km": 396
+        },
+        {
+          "nombre": "Rea",
+          "diametro_km": 1527
+        }
+      ],
+      "densidad_g_cm3": 0.687,
+      "color_predominante": "amarillo pálido",
+      "velocidad_orbital_km_s": 9.69,
+      "excentricidad_orbital": 0.057,
+      "curiosidades": [
+        "Es el único planeta menos denso que el agua",
+        "Sus anillos son los más espectaculares del sistema solar",
+        "Titán es la única luna con atmósfera densa"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 8,
+      "nombre": "Urano",
+      "tipo": "planeta",
+      "clasificacion": "gigante de hielo",
+      "posicion_en_sistema": 7,
+      "diametro_km": 50724,
+      "masa_kg": 8.681e+25,
+      "distancia_sol_km": 2870658186,
+      "distancia_sol_ua": 19.191,
+      "periodo_orbital_anos": 84.01,
+      "periodo_rotacion_horas": 17.24,
+      "temperatura_media_C": -195,
+      "gravedad_m_s2": 8.87,
+      "tiene_atmosfera": true,
+      "composicion_atmosfera": {
+        "hidrogeno_porcentaje": 82.5,
+        "helio_porcentaje": 15.2,
+        "metano_porcentaje": 2.3
+      },
+      "tiene_anillos": true,
+      "numero_anillos": 13,
+      "numero_lunas": 28,
+      "lunas_principales": [
+        {
+          "nombre": "Titania",
+          "diametro_km": 1578
+        },
+        {
+          "nombre": "Oberón",
+          "diametro_km": 1523
+        },
+        {
+          "nombre": "Umbriel",
+          "diametro_km": 1169
+        },
+        {
+          "nombre": "Ariel",
+          "diametro_km": 1158
+        },
+        {
+          "nombre": "Miranda",
+          "diametro_km": 472
+        }
+      ],
+      "color_predominante": "azul verdoso",
+      "velocidad_orbital_km_s": 6.81,
+      "excentricidad_orbital": 0.046,
+      "inclinacion_axial_grados": 97.77,
+      "rotacion_retrograda": true,
+      "curiosidades": [
+        "Está inclinado casi de lado, rotando casi en su costado",
+        "Es el planeta más frío del sistema solar",
+        "Sus lunas llevan nombres de personajes de Shakespeare y Alexander Pope"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    },
+    {
+      "id": 9,
+      "nombre": "Neptuno",
+      "tipo": "planeta",
+      "clasificacion": "gigante de hielo",
+      "posicion_en_sistema": 8,
+      "diametro_km": 49244,
+      "masa_kg": 1.024e+26,
+      "distancia_sol_km": 4498396441,
+      "distancia_sol_ua": 30.069,
+      "periodo_orbital_anos": 164.8,
+      "periodo_rotacion_horas": 16.11,
+      "temperatura_media_C": -200,
+      "gravedad_m_s2": 11.15,
+      "tiene_atmosfera": true,
+      "composicion_atmosfera": {
+        "hidrogeno_porcentaje": 80,
+        "helio_porcentaje": 19,
+        "metano_porcentaje": 1
+      },
+      "tiene_anillos": true,
+      "numero_anillos": 5,
+      "numero_lunas": 16,
+      "lunas_principales": [
+        {
+          "nombre": "Tritón",
+          "diametro_km": 2706,
+          "orbita_retrograda": true,
+          "temperatura_C": -235
+        },
+        {
+          "nombre": "Proteo",
+          "diametro_km": 420
+        },
+        {
+          "nombre": "Nereida",
+          "diametro_km": 340
+        }
+      ],
+      "color_predominante": "azul",
+      "velocidad_orbital_km_s": 5.43,
+      "excentricidad_orbital": 0.01,
+      "vientos_maximos_km_h": 2100,
+      "gran_mancha_oscura": true,
+      "curiosidades": [
+        "Tiene los vientos más fuertes del sistema solar (hasta 2100 km/h)",
+        "Fue el primer planeta descubierto mediante cálculos matemáticos antes de ser observado",
+        "Tritón es la única luna grande del sistema solar con órbita retrógrada"
+      ],
+      "nivel_exploracion": 0,
+      "notas_personales": ""
+    }
+  ]
+}

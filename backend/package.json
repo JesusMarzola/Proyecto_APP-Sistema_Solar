@@ -1,0 +1,35 @@
+{
+   
+    "name": "backend",
+   
+    "version": "1.0.0",
+   
+    "description": "",
+   
+    "main": "index.js",
+   
+    "keywords": [],
+   
+    "author": "",
+   
+    "license": "ISC",
+   
+    "type": "commonjs",
+   
+    "scripts": {
+   
+       
+    "dev": "json-server --watch db.json --port 4000",
+   
+       
+    "start": "json-server db.json --port 4000"
+   
+    },
+   
+    "dependencies": {
+   
+       
+    "json-server": "^0.17.4"
+   
+    }
+}
